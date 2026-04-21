@@ -1,0 +1,7 @@
+streamlit>=1.30.0
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.25.0
+pillow>=9.5.0
+deep-translator>=1.11.0
+torchvision
